@@ -1,0 +1,31 @@
+{
+  "name": "chemical_fixation_scheme",
+  "category": "remediation",
+  "description": "化学固定治理方案模板",
+  "author": "Builtin",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [
+    "remediation",
+    "chemical_immobilization",
+    "treatment"
+  ],
+  "soil_profile": {},
+  "simulation": {},
+  "initial_conditions": {},
+  "remediation": [
+    {
+      "technology": "chemical_immobilization",
+      "name": "化学固定",
+      "start_day": 0.0,
+      "end_day": 90.0,
+      "zone": {
+        "z_min": 0.0,
+        "z_max": 3.0
+      },
+      "parameters": {
+        "kd_multiplier": 5.0
+      }
+    }
+  ]
+}

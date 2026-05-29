@@ -1,0 +1,81 @@
+{
+  "name": "industrial_site_pb",
+  "category": "industrial_site",
+  "description": "工业场地铅污染标准仿真模板",
+  "author": "Builtin",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [
+    "industrial",
+    "Pb",
+    "contamination"
+  ],
+  "soil_profile": {
+    "domain_width": 50.0,
+    "domain_length": 50.0,
+    "layers": [
+      {
+        "name": "Fill",
+        "top_depth": 0.0,
+        "bottom_depth": 2.0,
+        "porosity": 0.4,
+        "bulk_density": 1400.0,
+        "hydraulic_conductivity": 0.3,
+        "longitudinal_dispersivity": 0.5,
+        "transverse_dispersivity": 0.05,
+        "organic_matter_content": 0.02,
+        "ph": 7.0,
+        "kd": {
+          "Pb": 0.1
+        }
+      },
+      {
+        "name": "Native Soil",
+        "top_depth": 2.0,
+        "bottom_depth": 6.0,
+        "porosity": 0.35,
+        "bulk_density": 1550.0,
+        "hydraulic_conductivity": 0.15,
+        "longitudinal_dispersivity": 0.3,
+        "transverse_dispersivity": 0.03,
+        "organic_matter_content": 0.01,
+        "ph": 7.2,
+        "kd": {
+          "Pb": 0.08
+        }
+      }
+    ]
+  },
+  "simulation": {
+    "metals": [
+      "Pb"
+    ],
+    "nz": 30,
+    "ny": 25,
+    "nx": 25,
+    "total_time": 365.0,
+    "dt": 0.1,
+    "precipitation_rate": 1000.0,
+    "infiltration_coefficient": 0.3,
+    "gw_gradient": [
+      0.01,
+      0.005,
+      -0.02
+    ]
+  },
+  "initial_conditions": {
+    "default": {
+      "uniform_concentration": 0.0,
+      "point_sources": [
+        {
+          "x": 12,
+          "y": 12,
+          "z": 2,
+          "concentration": 500.0,
+          "radius": 3
+        }
+      ]
+    }
+  },
+  "remediation": []
+}

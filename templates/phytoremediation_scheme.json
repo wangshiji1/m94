@@ -1,0 +1,33 @@
+{
+  "name": "phytoremediation_scheme",
+  "category": "remediation",
+  "description": "植物提取治理方案模板",
+  "author": "Builtin",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [
+    "remediation",
+    "phytoremediation",
+    "treatment"
+  ],
+  "soil_profile": {},
+  "simulation": {},
+  "initial_conditions": {},
+  "remediation": [
+    {
+      "technology": "phytoremediation",
+      "name": "植物修复",
+      "start_day": 0.0,
+      "end_day": 1095.0,
+      "zone": {
+        "z_min": 0.0,
+        "z_max": 2.0
+      },
+      "parameters": {
+        "extraction_rate": 0.1,
+        "plant_density": 4,
+        "root_depth_m": 2.0
+      }
+    }
+  ]
+}

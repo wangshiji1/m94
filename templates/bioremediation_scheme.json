@@ -1,0 +1,27 @@
+{
+  "name": "bioremediation_scheme",
+  "category": "remediation",
+  "description": "生物修复治理方案模板",
+  "author": "Builtin",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [
+    "remediation",
+    "bioremediation",
+    "treatment"
+  ],
+  "soil_profile": {},
+  "simulation": {},
+  "initial_conditions": {},
+  "remediation": [
+    {
+      "technology": "bioremediation",
+      "name": "微生物修复",
+      "start_day": 0.0,
+      "end_day": 365.0,
+      "parameters": {
+        "half_life_days": 180.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "agricultural_cd",
+  "category": "agricultural_land",
+  "description": "农田镉污染标准仿真模板",
+  "author": "Builtin",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [
+    "agriculture",
+    "Cd",
+    "contamination"
+  ],
+  "soil_profile": {
+    "domain_width": 100.0,
+    "domain_length": 100.0,
+    "layers": [
+      {
+        "name": "Plow Layer",
+        "top_depth": 0.0,
+        "bottom_depth": 0.3,
+        "porosity": 0.45,
+        "bulk_density": 1300.0,
+        "hydraulic_conductivity": 0.8,
+        "longitudinal_dispersivity": 0.6,
+        "transverse_dispersivity": 0.06,
+        "organic_matter_content": 0.03,
+        "ph": 6.5,
+        "kd": {
+          "Cd": 0.05
+        }
+      },
+      {
+        "name": "Subsoil",
+        "top_depth": 0.3,
+        "bottom_depth": 3.0,
+        "porosity": 0.42,
+        "bulk_density": 1350.0,
+        "hydraulic_conductivity": 0.5,
+        "longitudinal_dispersivity": 0.4,
+        "transverse_dispersivity": 0.04,
+        "organic_matter_content": 0.02,
+        "ph": 6.8,
+        "kd": {
+          "Cd": 0.04
+        }
+      }
+    ]
+  },
+  "simulation": {
+    "metals": [
+      "Cd"
+    ],
+    "nz": 20,
+    "ny": 30,
+    "nx": 30,
+    "total_time": 730.0,
+    "dt": 0.2,
+    "precipitation_rate": 1200.0,
+    "infiltration_coefficient": 0.5,
+    "gw_gradient": [
+      0.005,
+      0.003,
+      -0.01
+    ]
+  },
+  "initial_conditions": {
+    "default": {
+      "uniform_concentration": 10.0
+    }
+  },
+  "remediation": []
+}

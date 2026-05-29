@@ -1,0 +1,66 @@
+{
+  "report_time": "2026-05-29T16:18:15.335573",
+  "task_name": "自然衰减",
+  "metal": "Cd",
+  "config": {
+    "nz": 4,
+    "ny": 5,
+    "nx": 10,
+    "total_time": 30,
+    "dt": 1.0,
+    "precipitation_rate": 500,
+    "gw_gradient": [
+      0.001,
+      0.0,
+      0.0
+    ],
+    "remediation": [
+      {
+        "technology": "natural_attenuation",
+        "start_time": 0,
+        "end_time": 30,
+        "effectiveness": 0.3
+      }
+    ]
+  },
+  "concentration_stats": {
+    "min": 2.1236193098360084e-16,
+    "max": 48.177713206794266,
+    "mean": 2.3065199435162747,
+    "std": 7.653923217701322,
+    "median": 4.936695124806326e-06,
+    "p90": 2.3297185043158484,
+    "p95": 23.50526471743156,
+    "p99": 27.12515682190449,
+    "mass_reduction_pct": -130.65199435162748
+  },
+  "enrichment": {
+    "metal": "Cd",
+    "background_value": 0.097,
+    "mean_concentration": 2.3065199435162747,
+    "max_concentration": 48.177713206794266,
+    "mean_ef": 23.77855611872448,
+    "ef_class": "强烈富集",
+    "mean_igeo": -17.726737589588655,
+    "igeo_class": "无污染",
+    "contamination_degree": 23.77855611872448,
+    "ecological_risk": 713.3566835617344
+  },
+  "remediation_cost": {
+    "natural_attenuation": 1000.0,
+    "total": 1000.0
+  },
+  "cloud_map_files": {
+    "horizontal": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\horizontal_layer2_Cd.png",
+    "vertical_y": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\vertical_y2_Cd.png",
+    "vertical_x": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\vertical_x5_Cd.png",
+    "time_series_frames": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps"
+  },
+  "migration_files": {
+    "centroid_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\centroid_path_自然衰减_Cd.csv",
+    "peak_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\peak_path_自然衰减_Cd.csv",
+    "mass_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\mass_history_自然衰减_Cd.csv",
+    "migration_json": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\migration_data_自然衰减_Cd.json"
+  },
+  "elapsed_seconds": 0.002511262893676758
+}

@@ -1,0 +1,67 @@
+{
+  "report_time": "2026-05-29T16:18:16.539144",
+  "task_name": "生物修复",
+  "metal": "Cd",
+  "config": {
+    "nz": 4,
+    "ny": 5,
+    "nx": 10,
+    "total_time": 30,
+    "dt": 1.0,
+    "precipitation_rate": 500,
+    "gw_gradient": [
+      0.001,
+      0.0,
+      0.0
+    ],
+    "remediation": [
+      {
+        "technology": "bioremediation",
+        "start_time": 0,
+        "end_time": 30,
+        "decay_rate_coeff": 0.02,
+        "effectiveness": 0.7
+      }
+    ]
+  },
+  "concentration_stats": {
+    "min": 2.0613448844686138e-16,
+    "max": 46.42137262749112,
+    "mean": 2.2225926561397515,
+    "std": 7.374885949633424,
+    "median": 4.774135642687289e-06,
+    "p90": 2.247427999820556,
+    "p95": 22.64771073345639,
+    "p99": 26.1394707683076,
+    "mass_reduction_pct": -122.25926561397516
+  },
+  "enrichment": {
+    "metal": "Cd",
+    "background_value": 0.097,
+    "mean_concentration": 2.2225926561397515,
+    "max_concentration": 46.42137262749112,
+    "mean_ef": 22.9133263519562,
+    "ef_class": "强烈富集",
+    "mean_igeo": -17.77535681959656,
+    "igeo_class": "无污染",
+    "contamination_degree": 22.9133263519562,
+    "ecological_risk": 687.399790558686
+  },
+  "remediation_cost": {
+    "bioremediation": 5000.0,
+    "total": 5000.0
+  },
+  "cloud_map_files": {
+    "horizontal": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\horizontal_layer2_Cd.png",
+    "vertical_y": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\vertical_y2_Cd.png",
+    "vertical_x": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps\\vertical_x5_Cd.png",
+    "time_series_frames": "D:\\标注\\project28\\m94\\output_remediation_test2\\cloud_maps"
+  },
+  "migration_files": {
+    "centroid_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\centroid_path_生物修复_Cd.csv",
+    "peak_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\peak_path_生物修复_Cd.csv",
+    "mass_csv": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\mass_history_生物修复_Cd.csv",
+    "migration_json": "D:\\标注\\project28\\m94\\output_remediation_test2\\migration\\migration_data_生物修复_Cd.json"
+  },
+  "elapsed_seconds": 0.003518819808959961
+}

@@ -1,0 +1,53 @@
+{
+  "report_time": "2026-05-29T15:51:13.529200",
+  "task_name": "low_rainfall",
+  "metal": "Pb",
+  "config": {
+    "nz": 50,
+    "ny": 40,
+    "nx": 40,
+    "total_time": 180.0,
+    "dt": 0.1,
+    "precipitation_rate": 500.0,
+    "gw_gradient": [
+      0.01,
+      0.005,
+      -0.02
+    ]
+  },
+  "concentration_stats": {
+    "min": 1.806988516581942e-304,
+    "max": 464.2184679094208,
+    "mean": 0.39340012604692426,
+    "std": 9.375824502932499,
+    "median": 5.082736858369128e-109,
+    "p90": 2.5499139816149277e-37,
+    "p95": 1.1305557514503822e-23,
+    "p99": 6.999038671669168e-06
+  },
+  "enrichment": {
+    "metal": "Pb",
+    "background_value": 26.0,
+    "mean_concentration": 0.39340012604692426,
+    "max_concentration": 464.2184679094208,
+    "mean_ef": 0.015130774078727855,
+    "ef_class": "无富集",
+    "mean_igeo": -96.83184664758029,
+    "igeo_class": "无污染",
+    "contamination_degree": 0.015130774078727855,
+    "ecological_risk": 0.07565387039363927
+  },
+  "cloud_map_files": {
+    "horizontal": "D:\\标注\\project28\\m94\\bugfix_output\\cloud_maps\\horizontal_layer25_Pb.png",
+    "vertical_y": "D:\\标注\\project28\\m94\\bugfix_output\\cloud_maps\\vertical_y20_Pb.png",
+    "vertical_x": "D:\\标注\\project28\\m94\\bugfix_output\\cloud_maps\\vertical_x20_Pb.png",
+    "time_series_frames": "D:\\标注\\project28\\m94\\bugfix_output\\cloud_maps"
+  },
+  "migration_files": {
+    "centroid_csv": "D:\\标注\\project28\\m94\\bugfix_output\\migration\\centroid_path_low_rainfall_Pb.csv",
+    "peak_csv": "D:\\标注\\project28\\m94\\bugfix_output\\migration\\peak_path_low_rainfall_Pb.csv",
+    "mass_csv": "D:\\标注\\project28\\m94\\bugfix_output\\migration\\mass_history_low_rainfall_Pb.csv",
+    "migration_json": "D:\\标注\\project28\\m94\\bugfix_output\\migration\\migration_data_low_rainfall_Pb.json"
+  },
+  "elapsed_seconds": 21.999902963638306
+}

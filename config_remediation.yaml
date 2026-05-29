@@ -1,0 +1,114 @@
+name: "工业场地治理方案对比"
+
+soil_profile:
+  layers:
+    - name: "表层土"
+      top_depth: 0.0
+      bottom_depth: 1.0
+      porosity: 0.45
+      hydraulic_conductivity: 1e-5
+      bulk_density: 1.8
+      organic_matter_content: 0.02
+    - name: "中层土"
+      top_depth: 1.0
+      bottom_depth: 3.0
+      porosity: 0.40
+      hydraulic_conductivity: 5e-6
+      bulk_density: 1.9
+      organic_matter_content: 0.01
+    - name: "深层土"
+      top_depth: 3.0
+      bottom_depth: 6.0
+      porosity: 0.35
+      hydraulic_conductivity: 1e-6
+      bulk_density: 2.0
+      organic_matter_content: 0.005
+
+simulation:
+  name: "治理基础配置"
+  total_time: 365
+  dt: 1.0
+  metals: ["Pb", "Cd"]
+  precipitation: 800
+  infiltration_coefficient: 0.3
+  seepage_velocity:
+    x: 5e-7
+    y: 0.0
+    z: 0.0
+  diffusion_coefficient: 1e-9
+  grid:
+    nx: 20
+    ny: 10
+    nz: 6
+    dx: 0.5
+    dy: 0.5
+    dz: 1.0
+
+initial_conditions:
+  Pb:
+    type: "point_source"
+    center: [5, 5, 1]
+    concentration: 500.0
+    spread: 2
+  Cd:
+    type: "point_source"
+    center: [5, 5, 1]
+    concentration: 50.0
+    spread: 2
+
+scoring:
+  weight_effectiveness: 0.40
+  weight_speed: 0.20
+  weight_cost: 0.25
+  weight_risk: 0.15
+  target_ri: 150.0
+  target_reduction_pct: 80.0
+
+remediation_schemes:
+  - name: "生物修复方案"
+    remediation:
+      - technology: "bioremediation"
+        start_time: 0
+        end_time: 365
+        bioaugmentation: true
+        nutrient_addition: true
+        oxygen_injection: true
+        decay_rate_coeff: 0.005
+        effectiveness: 0.7
+
+  - name: "化学固定方案"
+    remediation:
+      - technology: "chemical_immobilization"
+        start_time: 0
+        end_time: 365
+        chemical_type: "phosphate"
+        application_rate: 50.0
+        kd_multiplier: 5.0
+        effectiveness: 0.8
+
+  - name: "植物修复方案"
+    remediation:
+      - technology: "phytoremediation"
+        start_time: 0
+        end_time: 365
+        plant_type: "hyperaccumulator"
+        planting_density: 4.0
+        harvest_frequency: 2
+        extraction_rate: 0.003
+        effectiveness: 0.5
+
+  - name: "PRB 可渗透反应墙"
+    remediation:
+      - technology: "permeable_reactive_barrier"
+        start_time: 0
+        end_time: 365
+        position_x: 10
+        width: 2
+        reactive_material: "zero_valent_iron"
+        thickness: 1.0
+        porosity: 0.35
+        effectiveness: 0.9
+
+scheduler:
+  mode: "local"
+  max_workers: 4

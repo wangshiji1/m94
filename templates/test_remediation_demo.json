@@ -1,0 +1,111 @@
+{
+  "name": "test_remediation_demo",
+  "category": "demo",
+  "description": "治理方案对比演示模板",
+  "author": "User",
+  "created_at": "",
+  "version": "1.0",
+  "tags": [],
+  "soil_profile": {
+    "layers": [
+      {
+        "name": "表层土",
+        "top_depth": 0.0,
+        "bottom_depth": 1.0,
+        "porosity": 0.45,
+        "hydraulic_conductivity": "1e-5",
+        "bulk_density": 1.8,
+        "organic_matter_content": 0.02,
+        "longitudinal_dispersivity": 0.5,
+        "transverse_dispersivity": 0.05,
+        "ph": 7.0
+      },
+      {
+        "name": "中层土",
+        "top_depth": 1.0,
+        "bottom_depth": 3.0,
+        "porosity": 0.4,
+        "hydraulic_conductivity": "5e-6",
+        "bulk_density": 1.9,
+        "organic_matter_content": 0.01,
+        "longitudinal_dispersivity": 0.5,
+        "transverse_dispersivity": 0.05,
+        "ph": 7.0
+      },
+      {
+        "name": "深层土",
+        "top_depth": 3.0,
+        "bottom_depth": 6.0,
+        "porosity": 0.35,
+        "hydraulic_conductivity": "1e-6",
+        "bulk_density": 2.0,
+        "organic_matter_content": 0.005,
+        "longitudinal_dispersivity": 0.5,
+        "transverse_dispersivity": 0.05,
+        "ph": 7.0
+      }
+    ],
+    "domain_width": 100.0,
+    "domain_length": 100.0
+  },
+  "simulation": {
+    "name": "治理基础配置",
+    "total_time": 365,
+    "dt": 1.0,
+    "metals": [
+      "Pb",
+      "Cd"
+    ],
+    "precipitation": 800,
+    "infiltration_coefficient": 0.3,
+    "seepage_velocity": {
+      "x": "5e-7",
+      "y": 0.0,
+      "z": 0.0
+    },
+    "diffusion_coefficient": "1e-9",
+    "grid": {
+      "nx": 20,
+      "ny": 10,
+      "nz": 6,
+      "dx": 0.5,
+      "dy": 0.5,
+      "dz": 1.0
+    },
+    "nz": 50,
+    "ny": 40,
+    "nx": 40,
+    "save_interval": 10,
+    "precipitation_rate": 1000.0,
+    "gw_gradient": [
+      0.01,
+      0.005,
+      -0.02
+    ],
+    "bc_type": "zero_gradient",
+    "bc_value": 0.0
+  },
+  "initial_conditions": {
+    "Pb": {
+      "type": "point_source",
+      "center": [
+        5,
+        5,
+        1
+      ],
+      "concentration": 500.0,
+      "spread": 2
+    },
+    "Cd": {
+      "type": "point_source",
+      "center": [
+        5,
+        5,
+        1
+      ],
+      "concentration": 50.0,
+      "spread": 2
+    }
+  },
+  "remediation": []
+}

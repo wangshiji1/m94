@@ -1,0 +1,53 @@
+{
+  "report_time": "2026-05-29T15:08:40.990826",
+  "task_name": "quick_test",
+  "metal": "Pb",
+  "config": {
+    "nz": 20,
+    "ny": 15,
+    "nx": 15,
+    "total_time": 30.0,
+    "dt": 0.05,
+    "precipitation_rate": 1000.0,
+    "gw_gradient": [
+      0.01,
+      0.005,
+      -0.02
+    ]
+  },
+  "concentration_stats": {
+    "min": 0.0,
+    "max": 498.276496673125,
+    "mean": 2.317007756567667,
+    "std": 24.8826238070598,
+    "median": 0.0,
+    "p90": 0.0,
+    "p95": 6.705175409284941e-17,
+    "p99": 1.1784665871869662
+  },
+  "enrichment": {
+    "metal": "Pb",
+    "background_value": 26.0,
+    "mean_concentration": 2.317007756567667,
+    "max_concentration": 498.276496673125,
+    "mean_ef": 0.08911568294491025,
+    "ef_class": "无富集",
+    "mean_igeo": -95.58378768184375,
+    "igeo_class": "无污染",
+    "contamination_degree": 0.08911568294491026,
+    "ecological_risk": 0.4455784147245513
+  },
+  "cloud_map_files": {
+    "horizontal": "test_output\\cloud_maps\\horizontal_layer10_Pb.png",
+    "vertical_y": "test_output\\cloud_maps\\vertical_y7_Pb.png",
+    "vertical_x": "test_output\\cloud_maps\\vertical_x7_Pb.png",
+    "time_series_frames": "test_output\\cloud_maps"
+  },
+  "migration_files": {
+    "centroid_csv": "test_output\\migration\\centroid_path_quick_test_Pb.csv",
+    "peak_csv": "test_output\\migration\\peak_path_quick_test_Pb.csv",
+    "mass_csv": "test_output\\migration\\mass_history_quick_test_Pb.csv",
+    "migration_json": "test_output\\migration\\migration_data_quick_test_Pb.json"
+  },
+  "elapsed_seconds": 0.13760757446289062
+}

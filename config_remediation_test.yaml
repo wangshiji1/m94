@@ -1,0 +1,65 @@
+name: "治理方案快速测试"
+
+soil_profile:
+  domain_width: 10.0
+  domain_length: 5.0
+  layers:
+    - name: "表层土"
+      top_depth: 0.0
+      bottom_depth: 2.0
+      porosity: 0.40
+      hydraulic_conductivity: 1e-5
+      bulk_density: 1.8
+      organic_matter_content: 0.01
+
+simulation:
+  name: "测试配置"
+  total_time: 30
+  dt: 1.0
+  metals: ["Cd"]
+  precipitation_rate: 500
+  infiltration_coefficient: 0.3
+  gw_gradient: [0.001, 0.0, 0.0]
+  diffusion_coefficient: 1e-9
+  nz: 4
+  ny: 5
+  nx: 10
+  dz: 0.5
+  dy: 1.0
+  dx: 1.0
+
+initial_conditions:
+  Cd:
+    uniform_concentration: 0.0
+    point_sources:
+      - x: 3
+        y: 2
+        z: 1
+        concentration: 50.0
+        radius: 1
+
+scoring:
+  weight_effectiveness: 0.40
+  weight_speed: 0.20
+  weight_cost: 0.25
+  weight_risk: 0.15
+
+remediation_schemes:
+  - name: "自然衰减"
+    remediation:
+      - technology: "natural_attenuation"
+        start_time: 0
+        end_time: 30
+        effectiveness: 0.3
+
+  - name: "生物修复"
+    remediation:
+      - technology: "bioremediation"
+        start_time: 0
+        end_time: 30
+        decay_rate_coeff: 0.02
+        effectiveness: 0.7
+
+scheduler:
+  mode: "local"
+  max_workers: 2
